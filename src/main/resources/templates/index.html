@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h2>안녕하세요</h2>
+    <p>홍길동입니다.</p>
+    <hr/>
+    <div><img src="/images/1.jpg" width="400px" /></div>
+    <hr/>
+<!--    <div><a th:href="@{/exam/hello?mid=admin&pwd=1234}">hello호출3</a></div>-->
+    <div><a th:href="@{/exam/hello(mid=khd1234,pwd=1234)}">hello호출4</a></div>
+    <div><a th:href="@{/exam/ex1/atom}">ex1호출</a></div>
+    <div><a th:href="@{/exam/ex2}">ex2호출</a></div>
+    <div><a th:href="@{/exam/ex3}">ex3호출</a></div>
+    <div><a th:href="@{/exam/ex4}">ex4호출</a></div>
+
+</body>
+</html>
